@@ -1,0 +1,10 @@
+﻿<div class="overlay">
+  <div class="box">
+    <h2>{{ employee.name }}</h2>
+    <p>Email: {{ employee.email }}</p>
+    <p>Department: {{ employee.department }}</p>
+    <p>Title: {{ employee.title }}</p>
+    <p>Status: {{ employee.status }}</p>
+    <button (click)="closed.emit()">Close</button>
+  </div>
+</div>

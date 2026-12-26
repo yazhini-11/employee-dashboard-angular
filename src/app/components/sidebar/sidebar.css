@@ -1,0 +1,23 @@
+﻿nav { position: sticky; top: 0; height: 100vh; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px; padding: 14px; background: #000; border-right: 1px solid #1e40af; }
+.brand, .menu { position: relative; overflow: hidden; isolation: isolate; border: 1px solid #1e3a8a; border-radius: 18px; }
+.brand { padding: 32px 16px; animation: drop .8s backwards; }
+.brand::before { content: ''; position: absolute; inset: -80%; z-index: -2; background: conic-gradient(transparent 0 60%, #3b82f6, transparent 85%); animation: spin 5s linear infinite; }
+.brand::after { content: ''; position: absolute; inset: 2px; z-index: -1; border-radius: 16px; background: linear-gradient(160deg, #0a1f5c, #000); }
+h1 { margin: 0; padding-left: 12px; border-left: 5px solid #3b82f6; font-size: 2rem; line-height: 1.1; }
+h1 span { display: block; animation: slide .7s backwards; }
+h1 span + span { animation-delay: .25s; }
+.hr { display: flex; flex-direction: column; align-items: center; gap: 16px; margin-top: 36px; font-size: 1.5rem; letter-spacing: 4px; }
+i { position: relative; display: grid; place-items: center; width: 62px; height: 62px; border-radius: 50%; background: linear-gradient(135deg, #3b82f6, #0a1f5c); animation: bob 2.4s ease-in-out infinite; }
+i::before, i::after { content: ''; position: absolute; inset: 0; border: 2px solid #60a5fa; border-radius: 50%; animation: ring 2s ease-out infinite; }
+i::after { animation-delay: 1s; }
+svg { width: 34px; height: 34px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; }
+.menu { flex: 1; display: flex; flex-direction: column; gap: 6px; padding: 14px 10px; background: radial-gradient(circle at 30% 40%, #2563eb55, #070d20 70%); animation: rise .8s .3s backwards; }
+.menu button { text-align: left; }
+.menu button:first-child { border-left: 3px solid #3b82f6; }
+.menu button:hover { transform: translateX(8px); box-shadow: 0 0 18px #3b82f699; background: #1d4ed8; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes ring { to { transform: scale(1.7); opacity: 0; } }
+@keyframes bob { 50% { transform: translateY(-6px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-40px); } }
+@keyframes slide { from { opacity: 0; transform: translateX(-30px); } }
+@media (max-width: 700px) { nav { position: static; height: auto; } .menu { flex-direction: row; } }

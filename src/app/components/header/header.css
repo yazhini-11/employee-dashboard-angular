@@ -1,0 +1,6 @@
+﻿header { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; padding: 24px; text-align: center; background: linear-gradient(115deg, #050a1f, #1e40af, #0a1f5c, #000); background-size: 300% 300%; animation: flow 9s ease infinite; }
+div { min-width: 140px; padding: 14px; background: #ffffff24; border: 1px solid #ffffff55; border-radius: 6px 28px; animation: glow 3s ease-in-out infinite; transition: transform .25s; }
+div:hover { transform: translateY(-6px); }
+b { display: block; font-size: 1.8rem; }
+@keyframes flow { 50% { background-position: 100% 50%; } }
+@keyframes glow { 50% { box-shadow: 0 0 22px #3b82f6aa; } }

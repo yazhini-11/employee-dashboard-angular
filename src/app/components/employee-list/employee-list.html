@@ -1,0 +1,27 @@
+﻿<div class="scroll">
+  <table>
+    <tr><th>Name</th><th>Email</th><th>Department</th><th>Title</th><th>Status</th><th>Actions</th></tr>
+    @for (e of employees; track e.id) {
+      <tr class="row">
+        <td>{{ e.name }}</td>
+        <td>{{ e.email }}</td>
+        <td>{{ e.department }}</td>
+        <td>{{ e.title }}</td>
+        <td>
+          @switch (e.status) {
+            @case ('Active') { <span class="green">&#9679; Active</span> }
+            @case ('On Leave') { <span class="yellow">&#9679; On Leave</span> }
+            @default { <span class="red">&#9679; Inactive</span> }
+          }
+        </td>
+        <td>
+          <button (click)="view.emit(e)">View</button>
+          <button (click)="edit.emit(e)">Edit</button>
+          <button class="danger" (click)="remove.emit(e)">Delete</button>
+        </td>
+      </tr>
+    } @empty {
+      <tr><td colspan="6">No employees found</td></tr>
+    }
+  </table>
+</div>

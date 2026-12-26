@@ -1,0 +1,2 @@
+﻿input, select { display: block; width: 100%; box-sizing: border-box; margin: 8px 0; }
+button:disabled { opacity: .5; }

@@ -1,0 +1,11 @@
+﻿body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: #05070d; color: #e5e9f5; }
+input, select, button { font: inherit; padding: 8px 12px; margin: 4px; border-radius: 6px; border: 1px solid #1f2f63; background: #0c1224; color: #fff; }
+input:focus, select:focus { outline: 2px solid #3b82f6; box-shadow: 0 0 16px #3b82f688; }
+button { background: #142044; cursor: pointer; border-radius: 4px 14px; transition: transform .2s; }
+button:hover { transform: translateY(-2px); border-color: #3b82f6; }
+.primary { background: linear-gradient(120deg, #0a1f5c, #3b82f6); }
+.danger { background: linear-gradient(120deg, #991b1b, #dc2626); }
+.overlay { position: fixed; inset: 0; display: grid; place-items: center; background: #000a; z-index: 10; }
+.box { width: min(360px, 92vw); padding: 24px; background: #0c1224; border: 1px solid #3b82f6; border-radius: 12px; animation: rise .3s backwards; }
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

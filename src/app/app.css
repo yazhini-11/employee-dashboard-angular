@@ -1,0 +1,8 @@
+﻿:host { display: grid; grid-template-columns: 260px minmax(0, 1fr); grid-template-rows: auto 1fr auto; min-height: 100vh; }
+app-sidebar { grid-column: 1; grid-row: 1 / span 3; }
+app-header, app-footer { grid-column: 2; }
+main { grid-column: 2; padding: 24px; animation: rise .7s backwards; }
+section { background: #0c1224; border: 2px solid #3b82f6; border-radius: 6px 30px; padding: 24px; }
+h2 { color: #60a5fa; margin-top: 0; }
+.toast { position: fixed; right: 16px; bottom: 16px; padding: 12px 18px; background: #1e40af; border-radius: 8px; animation: rise .3s; }
+@media (max-width: 700px) { :host { display: block; } main { padding: 12px; } section { padding: 12px; } }
